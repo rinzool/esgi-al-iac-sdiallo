@@ -1,1 +1,3 @@
 Q4: ...
+le bucket esgi-paris-al-m2-iac-sdiallo-tp2 existe déjà sur mon compte AWS
+il a été créé lors de la précedente exécution,  la fonction s3.create_bucket() échoue parce qu'elle essaie de créer un bucket qui porte le même nom.
